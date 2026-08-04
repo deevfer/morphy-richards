@@ -1,0 +1,989 @@
+@media (min-width: 320px) and (max-width: 484px){
+
+	.__desktop{
+		display: none;
+	}
+	.__responsive{
+		display: block;
+	}
+    .__menuResponsive{
+        display: block;
+    }
+    .__menuDesktop{
+        display: none;
+    }
+    .__footerItems {
+        flex-direction: column;
+        margin: 20px 0px;
+    }
+    .__footerBottom {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin: 0 0 10px;
+    }
+    .__contactInfo {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 0;
+    }
+    .__phone {
+        border-right: none;
+        padding-right: 0;
+        margin-right: 0;
+    }
+    .__mail {
+        border-right: 0;
+        padding-right: 0;
+        margin-right: 0;
+    }
+    .__footerTop {
+        height: auto;
+    }
+    .__textOverlay h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textOverlay h3 {
+        font-size: 14px;
+        line-height: 30px;
+    }
+    .__coverImgLeft {
+        height: auto;
+        margin-bottom: 10px;
+    }
+    .__coverContent .col-md-9 {
+        padding-left: 15px!important;
+    }
+    .__coverContent .col-md-3 {
+        padding-right: 15px !important;
+    }
+    .__coverImgRight {
+        margin-bottom: 10px;
+        height: 300px;
+    }
+    .__coverImgRight .__textOverlay h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textOverlay {
+        bottom: 20px;
+        margin: 0 0px 0 0;
+    }
+    .__ctaLegadoContent {
+        width: 80%;
+        margin: auto;
+    }
+    .__ctaLegadoContent p {
+        width: 100%;
+    }
+    .__leftCategories {
+        padding-left: 15px !important;
+    }
+    .__rightCategories {
+        padding-right: 15px !important;
+    }
+    .__categoryLeft {
+        margin-bottom: 15px;
+    }
+    .__arrows {
+        padding: 0 10px;
+    }
+    .__ctaInnovacionBack {
+        height: auto;
+    }
+    .__ctaInnovacionBack .__ctaOverlayInnovacion h1 {
+        font-size: 26px;
+        line-height: 30px;
+        margin: 0 10px;
+    }
+    .__ctaInnovacionBack .__ctaOverlayInnovacion {
+        background: #00000073;
+    }
+    .__launchSectionContent .col-md-7 {
+        padding-left: 15px !important;
+    }
+    .__launchContentText {
+        margin-bottom: 35px;
+    }
+    .__launchContentImgCover {
+        height: auto;
+    }
+    .__textCoverSomos {
+        justify-content: flex-start;
+        padding: 60px 20px;
+        width: 100%;
+        background: #0000003d;
+    }
+    .__textCoverSomos h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textCoverSomos p {
+        font-size: 12px;
+        margin: 10px 0 0;
+    }
+    .__presenciaLeft {
+        padding-left: 15px !important;
+        margin-bottom: 15px;
+    }
+    .__presenciaContentItem {
+        padding: 30px 40px;
+    }
+    .__presenciaContentItemRight {
+        height: 410px;
+    }
+    .__presenciaRight {
+        padding-right: 15px !important;
+    }
+    .__textCoverSomos.__innovacionTextCover {
+        width: 100%;
+    }
+    .__categoriasInnovacionBody .__leftInnovacion {
+        padding-left: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriasInnovacionBody .__rightInnovacion {
+        padding-right: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriaInnovacionItem.__bottomSpacer {
+        margin-bottom: 0px;
+    }
+    .__conoceInnovacionBack {
+        height: 460px;
+    }
+    .__conoceInnovacionBackContent h1 {
+        font-size: 36px;
+        line-height: 30px;
+        text-align: center;
+    }
+    .__productBodyProducts .col-md-5 {
+        padding-left: 15px !important;
+        margin-bottom: 15px;
+    }
+    .__productBodyProducts .__productsList {
+        height: 380px;
+    }
+    section.__productContentBody {
+        padding: 40px 0;
+    }
+    .__productTitleContent {
+        width: 75%;
+    }
+    .__productTitleContent h1 {
+        font-size: 36px;
+        line-height: 40px;
+    }
+    .__productDescInfo p {
+        text-align: center;
+    }
+    .__productDescSecInfo p {
+        text-align: center;
+    }
+    .__storesImgs {
+        flex-direction: column;
+        width: 40%;
+        justify-content: space-between;
+        margin: auto;
+    }
+    .__storeItem {
+        width: 100%;
+        margin: 10px auto;
+    }
+    .__sliderProductTitle h1 {
+        font-size: 26px;
+    }
+    .__sliderItemProduct {
+        margin-bottom: 15px;
+    }
+    .__imgTopProduct {
+        height: auto;
+    }
+    .__blogTitle {
+        width: 80%;
+    }
+    .__imgCoverBlogPrincipal {
+        height: auto;
+    }
+    .__imgCoverBlogSec {
+        height: auto;
+    }
+    .__contactanosBlog .__conoceInnovacionBackContent {
+        width: 90%;
+    }
+    .__postCover {
+        height: auto;
+    }
+    .__textCoverSoporte h1 {
+        width: 100%;
+    }
+    .__textCoverSomos.__textCoverSoporte p {
+        width: 100%;
+    }
+    .__textCoverSomos.__textCoverSoporte{
+        background: #00000070;
+    }
+    .__textCoverDiagnostico {
+        padding: 60px 25px;
+    }
+    .__textCoverDiagnostico h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textCoverDiagnostico p {
+        font-size: 12px;
+        width: 100%;
+        text-align: left;
+    }
+    .__solicitaItem {
+        margin-bottom: 15px;
+    }
+    .__textCoverGarantia{
+        width: 100%;
+        background: #ffffff3d;
+    }
+    .__textCoverGarantia.__textCoverContact p {
+        width: 100%;
+    }
+    .__iconItem {
+        width: 95px;
+        margin: 0 10px;
+    }
+    .__garantiaItem {
+        padding: 40px 20px;
+        height: 360px;
+    }
+    .__asistenciaContent .__iconItem {
+        width: 245px;
+        margin: 0 10px;
+    }
+    .__asistenciaContent .__garantiaItem {
+        padding: 40px 20px;
+        height: 220px;
+    }
+    .__form {
+        padding: 40px 0;
+    }
+}
+
+
+@media (min-width: 568px) and (max-width: 736px){
+
+	.__desktop{
+		display: none;
+	}
+	.__responsive{
+		display: none;
+	}
+	.__landscape{
+		display: block;
+	}
+    .__menuResponsive{
+        display: block;
+    }
+    .__menuDesktop{
+        display: none;
+    }
+    .__footerItems {
+        flex-direction: column;
+        margin: 20px 0px;
+    }
+    .__footerBottom {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin: 0 0 10px;
+    }
+    .__contactInfo {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 0;
+    }
+    .__phone {
+        border-right: none;
+        padding-right: 0;
+        margin-right: 0;
+    }
+    .__mail {
+        border-right: 0;
+        padding-right: 0;
+        margin-right: 0;
+    }
+    .__footerTop {
+        height: auto;
+    }
+    .__textOverlay h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textOverlay h3 {
+        font-size: 14px;
+        line-height: 30px;
+    }
+    .__coverImgLeft {
+        height: auto;
+        margin-bottom: 10px;
+    }
+    .__coverContent .col-md-9 {
+        padding-left: 15px!important;
+    }
+    .__coverContent .col-md-3 {
+        padding-right: 15px !important;
+    }
+    .__coverImgRight {
+        margin-bottom: 10px;
+        height: 300px;
+    }
+    .__coverImgRight .__textOverlay h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textOverlay {
+        bottom: 20px;
+        margin: 0 0px 0 0;
+    }
+    .__ctaLegadoContent {
+        width: 80%;
+        margin: auto;
+    }
+    .__ctaLegadoContent p {
+        width: 100%;
+    }
+    .__leftCategories {
+        padding-left: 15px !important;
+    }
+    .__rightCategories {
+        padding-right: 15px !important;
+    }
+    .__categoryLeft {
+        margin-bottom: 15px;
+    }
+    .__arrows {
+        padding: 0 10px;
+    }
+    .__ctaInnovacionBack {
+        height: auto;
+    }
+    .__ctaInnovacionBack .__ctaOverlayInnovacion h1 {
+        font-size: 26px;
+        line-height: 30px;
+        margin: 0 10px;
+    }
+    .__ctaInnovacionBack .__ctaOverlayInnovacion {
+        background: #00000073;
+    }
+    .__launchSectionContent .col-md-7 {
+        padding-left: 15px !important;
+    }
+    .__launchContentText {
+        margin-bottom: 35px;
+    }
+    .__launchContentImgCover {
+        height: auto;
+    }
+    .navbar .menu-items {
+        height: auto;
+        padding-bottom: 80px;
+    }
+    .__textCoverSomos {
+        justify-content: flex-start;
+        padding: 60px 20px;
+        width: 100%;
+        background: #0000003d;
+    }
+    .__textCoverSomos h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textCoverSomos p {
+        font-size: 12px;
+        margin: 10px 0 0;
+        width: 60%;
+    }
+    .__presenciaLeft {
+        padding-left: 15px !important;
+        margin-bottom: 15px;
+    }
+    .__presenciaContentItem {
+        padding: 50px 60px;
+    }
+    .__presenciaContentItemRight {
+        height: 360px;
+    }
+    .__presenciaRight {
+        padding-right: 15px !important;
+    }
+    .__textCoverSomos.__innovacionTextCover {
+        width: 100%;
+    }
+    .__textCoverSomos.__innovacionTextCover h1 {
+        font-size: 26px;
+        line-height: 30px;
+        width: 50%;
+    }
+    .__categoriasInnovacionBody .__leftInnovacion {
+        padding-left: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriasInnovacionBody .__rightInnovacion {
+        padding-right: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriaInnovacionItem.__bottomSpacer {
+        margin-bottom: 0px;
+    }
+    .__conoceInnovacionBackContent h1 {
+        font-size: 36px;
+        line-height: 30px;
+        text-align: center;
+    }
+    .__productBodyProducts .col-md-5 {
+        padding-left: 15px !important;
+        margin-bottom: 15px;
+    }
+    .__productBodyProducts .__productsList {
+        height: 260px;
+    }
+    .__imgProductCover {
+        top: -140px;
+    }
+    .__imgProductCover img {
+        width: 50%;
+    }
+    .__productBodyProducts .__imgProductList {
+        width: 70%;
+        margin: auto;
+    }
+    .__productsListDesc {
+        width: 90%;
+        margin: auto;
+    }
+    .__productBodyProducts .col-md-4 {
+        width: 50%;
+        float: left;
+    }
+
+    section.__productContentBody {
+        padding: 40px 0;
+    }
+    .__productTitleContent {
+        width: 75%;
+    }
+    .__productTitleContent h1 {
+        font-size: 36px;
+        line-height: 40px;
+    }
+    .__productDescInfo p {
+        text-align: center;
+    }
+    .__productDescSecInfo p {
+        text-align: center;
+    }
+    .__storesImgs {
+        flex-direction: row;
+        width: 70%;
+        justify-content: space-between;
+        margin: auto;
+    }
+    .__storeItem {
+        width: 100%;
+        margin: 10px 20px;
+    }
+    .__sliderProductTitle h1 {
+        font-size: 26px;
+    }
+    .__sliderItemProduct {
+        margin-bottom: 15px;
+    }
+    .__imgTopProduct {
+        height: auto;
+    }
+    .__productImgPrinc {
+        width: 60%;
+        margin: auto;
+    }
+    .__imgProductImg {
+        width: 40%;
+        margin: auto;
+    }
+    .__galleryInfoProduct .col-md-7 {
+        width: 60%;
+        float: left;
+    }
+    .__galleryInfoProduct .col-md-5 {
+        width: 40%;
+        float: left;
+    }
+    .__blogArticles .col-md-6 {
+        width: 50%;
+        float: left;
+    }
+    .__imgCoverBlogSec {
+        height: auto;
+    }
+    .__textCoverSomos.__textCoverSoporte p {
+        width: 100%;
+    }
+    .__textCoverSomos.__textCoverSoporte{
+        background: #00000070;
+    }
+    .__textCoverDiagnostico {
+        padding: 60px 25px;
+        align-items: flex-start;
+    }
+    .__textCoverDiagnostico h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textCoverDiagnostico p {
+        font-size: 12px;
+        width: 100%;
+        text-align: left;
+    }
+    .__solicitaItem {
+        margin-bottom: 15px;
+    }
+    .__solicitaContentBody .col-md-6 {
+        width: 50%;
+        float: left;
+    }
+    .__textCoverGarantia{
+        width: 100%;
+        background: #ffffff3d;
+    }
+    .__textCoverGarantia h1 {
+        font-size: 26px;
+        line-height: 30px;
+        width: 60%;
+    }
+    .__textCoverGarantia.__textCoverContact p {
+        width: 50%;
+    }
+    .__iconItem {
+        width: 45px;
+        margin: 0 10px;
+    }
+    .__garantiaItem {
+        padding: 40px 20px;
+        height: 260px;
+        width: 80%;
+        margin: auto;
+    }
+    .__asistenciaContent .__iconItem {
+        width: 115px;
+        margin: 0 10px;
+    }
+    .__asistenciaContent .__garantiaItem {
+        padding: 40px 20px;
+        height: 160px;
+    }
+    .__form {
+        padding: 40px 0;
+    }
+    .__textCoverSomos.__textCoverContact h1 {
+        width: 60%;
+    }
+}
+
+
+@media (min-width: 768px) and (max-width: 800px){
+
+	.__desktop{
+		display: none;
+	}
+	.__responsive{
+		display: none;
+	}
+    .__menuResponsive{
+        display: block;
+    }
+    .__menuDesktop{
+        display: none;
+    }
+    .__landscape{
+        display: block;
+    }
+    .__footerItems {
+        flex-direction: column;
+        margin: 20px 0px;
+    }
+    .__footerBottom {
+        text-align: center;
+        display: flex;
+        justify-content: center;
+        margin: 0 0 10px;
+    }
+    .__contactInfo {
+        flex-direction: column;
+        align-items: center;
+        margin: 20px 0;
+    }
+    .__phone {
+        border-right: none;
+        padding-right: 0;
+        margin-right: 0;
+    }
+    .__mail {
+        border-right: 0;
+        padding-right: 0;
+        margin-right: 0;
+    }
+    .__footerTop {
+        height: auto;
+    }
+    .__textOverlay h1 {
+        font-size: 14px!important;
+        line-height: 20px!important;
+    }
+    .__textOverlay h3 {
+        font-size: 10px!important;
+        line-height: 30px!important;
+    }
+    .__coverImgLeft {
+        height: auto;
+        margin-bottom: 10px;
+    }
+    .__coverContent .col-md-9 {
+        padding-left: 15px!important;
+    }
+    .__coverContent .col-md-3 {
+        padding-right: 15px !important;
+    }
+    .__coverImgRight {
+        margin-bottom: 10px;
+        height: auto;
+    }
+    .__coverImgRight .__textOverlay h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__coverImgRight .__textOverlay {
+        bottom: 20px;
+        margin: 0;
+    }
+    .__ctaLegadoContent {
+        width: 80%;
+        margin: auto;
+    }
+    .__ctaLegadoContent p {
+        width: 100%;
+    }
+    .__leftCategories {
+        padding-left: 15px !important;
+    }
+    .__rightCategories {
+        padding-right: 15px !important;
+    }
+    .__categoryLeft {
+        margin-bottom: 15px;
+    }
+    .__arrows {
+        padding: 0 10px;
+    }
+    .__ctaInnovacionBack {
+        height: auto;
+    }
+    .__ctaInnovacionBack .__ctaOverlayInnovacion h1 {
+        font-size: 26px;
+        line-height: 30px;
+        margin: 0 10px;
+    }
+    .__ctaInnovacionBack .__ctaOverlayInnovacion {
+        background: #00000073;
+    }
+    .__launchSectionContent .col-md-7 {
+        padding-left: 15px !important;
+    }
+    .__launchContentText {
+        margin-bottom: 35px;
+    }
+    .__launchContentImgCover {
+        height: auto;
+    }
+    .__coverImgRight .__coverOverlay {
+        padding: 0px 0px 20px 10px;
+    }
+    .__itemSliderName p {
+        font-size: 12px;
+    }
+    .__textCoverSomos {
+        justify-content: flex-start;
+        padding: 60px 20px;
+        width: 100%;
+        background: #0000003d;
+    }
+    .__textCoverSomos h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textCoverSomos p {
+        font-size: 12px;
+        margin: 10px 0 0;
+        width: 60%;
+    }
+    .__presenciaLeft {
+        padding-left: 15px !important;
+        margin-bottom: 15px;
+    }
+    .__presenciaContentItem {
+        padding: 30px 40px;
+        height: 360px;
+    }
+    .__presenciaContentItemRight {
+        height: 360px;
+    }
+    .__presenciaRight {
+        padding-right: 15px !important;
+    }
+    .__contentPresencia img {
+        width: 200%;
+    }
+    .__overlayPresenciaText h2 {
+        font-size: 16px;
+        line-height: 20px;
+    }
+    .__conoceInnovacionBackContent h1 {
+        font-size: 36px;
+        line-height: 30px;
+        text-align: center;
+    }
+    .__categoriasInnovacionBody .__leftInnovacion {
+        padding-left: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriasInnovacionBody .__rightInnovacion {
+        padding-right: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriaInnovacionItem.__bottomSpacer {
+        margin-bottom: 0px;
+    }
+    .__textCategoriaInnovacion h1 {
+        font-size: 26px;
+    }
+    .__productBodyProducts .col-md-5 {
+        padding-left: 15px !important;
+        margin-bottom: 15px;
+    }
+    .__productBodyProducts .__productsList {
+        height: 230px;
+    }
+    .__imgProductCover {
+        top: -60px;
+    }
+    .__imgProductCover img {
+        width: 80%;
+    }
+    .__productBodyProducts .__imgProductList {
+        width: 100%;
+        margin: auto;
+    }
+    .__productsListDesc {
+        width: 90%;
+        margin: auto;
+    }
+    .__productBodyProducts .col-md-4 {
+        width: 50%;
+        float: left;
+    }
+
+    section.__productContentBody {
+        padding: 40px 0;
+    }
+    .__productTitleContent {
+        width: 75%;
+    }
+    .__productTitleContent h1 {
+        font-size: 36px;
+        line-height: 40px;
+    }
+    .__productDescInfo p {
+        text-align: center;
+        font-size: 12px;
+    }
+    .__productDescSecInfo p {
+        text-align: center;
+        font-size: 12px;
+    }
+    .__storesImgs {
+        flex-direction: row;
+        width: 70%;
+        justify-content: space-between;
+        margin: auto;
+    }
+    .__storeItem {
+        width: 100%;
+        margin: 10px 20px;
+    }
+    .__sliderProductTitle h1 {
+        font-size: 26px;
+    }
+    .__sliderItemProduct {
+        margin-bottom: 15px;
+    }
+    .__imgTopProduct {
+        height: auto;
+    }
+    .__productImgPrinc {
+        width: 60%;
+        margin: auto;
+    }
+    .__imgProductImg {
+        width: 100%;
+        margin: auto;
+    }
+    .__imgBottomProduct {
+        height: 120px;
+        border-radius: 20px;
+    }
+
+    .__imgCoverBlogPrincipal {
+        height: auto;
+    }
+    .__imgCoverBlogSec {
+        height: auto;
+    }
+    .__textCoverDiagnostico {
+        padding: 60px 25px;
+        align-items: flex-start;
+    }
+    .__textCoverDiagnostico h1 {
+        font-size: 26px;
+        line-height: 30px;
+    }
+    .__textCoverDiagnostico p {
+        font-size: 12px;
+        width: 100%;
+        text-align: left;
+    }
+    .__textCoverGarantia{
+        width: 100%;
+        background: #ffffff3d;
+    }
+    .__textCoverGarantia h1 {
+        font-size: 26px;
+        line-height: 30px;
+        width: 60%;
+    }
+    .__textCoverGarantia.__textCoverContact p {
+        width: 50%;
+    }
+    .__iconItem {
+        width: 45px;
+        margin: 0 10px;
+    }
+    .__garantiaItem {
+        padding: 40px 20px;
+        height: 260px;
+        width: 80%;
+        margin: auto;
+    }
+    .__asistenciaContent .__iconItem {
+        width: 215px;
+        margin: 0 10px;
+    }
+    .__asistenciaContent .__garantiaItem {
+        padding: 40px 0px;
+        height: 160px;
+        width: 100%;
+    }
+    .__form {
+        padding: 40px 0;
+    }
+    .__textCoverSomos.__textCoverContact h1 {
+        width: 60%;
+    }
+    .__coverRightContent {
+        justify-content: space-evenly;
+    }
+}
+
+
+@media (min-width:800px) and (max-width: 1050px){
+
+
+	.__desktop{
+		display: block;
+	}
+	.__responsive{
+		display: none;
+	}
+    .__textCoverSomos.__innovacionTextCover h1 {
+        font-size: 36px;
+        margin: 0;
+        font-family: 'PrincipalBold';
+        line-height: 40px;
+        color: #fff;
+    }
+    .__categoriasInnovacionBody .__leftInnovacion {
+        padding-left: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriasInnovacionBody .__rightInnovacion {
+        padding-right: 15px !important;
+        margin-bottom: 15px !important;
+    }
+    .__categoriaInnovacionItem.__bottomSpacer {
+        margin-bottom: 0px;
+    }
+    .__textCategoriaInnovacion h1 {
+        font-size: 26px;
+    }
+
+    .__productBodyProducts .col-md-5 {
+        padding-left: 15px !important;
+        margin-bottom: 15px;
+    }
+    .__imgBottomProduct {
+        height: 120px;
+        border-radius: 20px;
+    }
+
+    .__imgCoverBlogPrincipal {
+        height: auto;
+    }
+    .__imgCoverBlogSec {
+        height: auto;
+    }
+    .__contactanosBlog .__conoceInnovacionBackContent {
+        width: 60%;
+    }
+    .__textCoverGarantia{
+        width: 100%;
+        background: #ffffff3d;
+    }
+    .__textCoverGarantia h1 {
+        font-size: 26px;
+        line-height: 30px;
+        width: 60%;
+    }
+    .__textCoverGarantia.__textCoverContact p {
+        width: 50%;
+    }
+    .__iconItem {
+        width: 45px;
+        margin: 0 10px;
+    }
+    .__garantiaItem {
+        padding: 40px 20px;
+        height: 260px;
+        width: 80%;
+        margin: auto;
+    }
+    .__asistenciaContent .__iconItem {
+        width: 215px;
+        margin: 0 10px;
+    }
+    .__asistenciaContent .__garantiaItem {
+        padding: 40px 0px;
+        height: 160px;
+        width: 100%;
+    }
+    .__form {
+        padding: 40px 0;
+    }
+    .__coverRightContent {
+        justify-content: space-evenly;
+    }
+}
